@@ -15,29 +15,40 @@ const experiences: ExperienceItem[] = [
     title: "SDE - 2",
     company: "Aerchain",
     companyLink: "https://www.aerchain.io/",
-    date: "March 2023 - Present",
+    date: "June 2026 - Present",
     points: [
-      "Worked closely with Product and Business teams to understand customer pain points and workflows, translating them into well-designed, scalable features and delivering them end-to-end.",
-      "Redesigned and implemented the application’s authentication architecture by introducing SSO, Social Login, and Magic Link authentication, with secure token-based authentication, authorization flows, and third-party identity provider integrations, improving maintainability and streamlining user onboarding.",
-      "Led sprint issue resolution as Single Point of Contact (SPOC), ensuring critical issues were resolved within 1 hour to minimize downtime.",
-      "Built and deployed scalable APIs integrated with Syspro and SAP, fully automating data sync and eliminating manual data entry.",
-      "Enhanced code quality and team efficiency through peer code reviews, clean code practices."
+      "Architected and built a centralized Shared Permission Engine from scratch to manage granular access control and authorization across complex procurement workflows.",
+      "Owned the end-to-end design, development, and delivery of product features, from understanding business requirements to production deployment.",
+      "Collaborated with Product and Business teams to understand customer pain points, evaluate technical feasibility, and design scalable solutions.",
+      "Conducted peer code reviews across the engineering team, ensuring code quality, maintainability, architectural consistency, and coding standards."
+    ]
+  },
+  {
+    title: "SDE - 1",
+    company: "Aerchain",
+    companyLink: "https://www.aerchain.io/",
+    date: "February 2023 - June 2026",
+    points: [
+      "Redesigned the application's authentication architecture to support SSO, Social Login, and Magic Link authentication, including secure token-based flows and third-party identity provider integrations.",
+      "Optimized 30+ REST API endpoints through database query optimization, parallel execution, and performance bottleneck analysis, reducing API response times by 50%.",
+      "Took ownership of production issues, performed root cause analysis, and coordinated with Product, QA, and Customer Support teams to deliver timely fixes.",
+      "Designed and developed enterprise integration APIs for SAP and Syspro, automating customer data synchronization across procurement and ERP systems.",
+      "Served as the Single Point of Contact (SPOC) for sprint issue resolution, coordinating with cross-functional teams to prioritize and resolve critical issues."
     ]
   },
   {
     title: "SDE - Intern",
     company: "MountBlue Technologies",
     companyLink: "https://www.mountblue.io/",
-    date: "November 2022 - March 2023",
+    date: "November 2022 - February 2023",
     points: [
-      "Completed intensive Full-Stack Developer training, gaining expertise in React, Node.js, and RESTful APIs under industry professionals.",
-      "Designed and built multiple web applications, including an e-commerce platform and CRUD application, improving problem-solving skills.",
-      "Applied clean coding principles and optimized code efficiency, reducing execution time and improving maintainability.",
-      "Participated in weekly coding challenges and group discussions to enhance coding skills and collaboration."
+      "Completed intensive full-stack development training focused on React.js, Node.js, JavaScript, and RESTful APIs.",
+      "Designed and developed multiple web applications, including an e-commerce platform and CRUD applications.",
+      "Applied clean coding principles to improve code readability, performance, and maintainability.",
+      "Participated in coding challenges, peer reviews, and group discussions to strengthen problem-solving and collaboration skills."
     ]
   }
 ];
-
 const Experience = () => {
   const [activeTab, setActiveTab] = useState(0);
 
